@@ -363,4 +363,3 @@ Vay 沒有接話。
 - [AI Simulations Grounded in Rich Self-Reports Increase Accuracy and Reduce Distortion（Park et al., 2024）](https://arxiv.org/abs/2411.10109)
 - [Six Fallacies in Substituting Large Language Models for Human Participants（Lin）](https://arxiv.org/abs/2402.04470)
 
-> ⚠️ 本文數字依 alphaXiv 論文頁面的摘要與概述整理，論文全文尚未取得，引用前建議對照原文。Ashokkumar 等人的預印本與 Nature 刊出版數字不同（預印本：476 個效應、r = 0.85；Nature 版：469 個效應），引用時請注意版本。
